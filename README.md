@@ -1,7 +1,7 @@
 # 🎓 StudyMate – An AI Tutor That Explains Machine Learning to Beginners
 
 *ITAI2377-Data-science-StudyMate-Final/: Implementing a Domain-Specific AI Assistant**
-**Group 7:** Sadia Saeed · Eva Abouabouharb · Neida Guzman
+**Group 7:** Sadia Saeed · Eva Abou abou harb · Neida Guzman
 
 StudyMate helps people with **no AI background** learn machine learning. A student types a question in plain words, and StudyMate:
 
